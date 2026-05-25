@@ -213,17 +213,24 @@
 
     cursor: pointer;
     display: flex;
+    align-items: center;
     justify-content: center;
   }
 
   .header-actions__action .svg-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     height: var(--button-size);
     width: var(--button-size);
   }
 
-  .header-actions__action svg {
+  .header-actions__action svg,
+  .header-actions__action img {
+    display: block;
     width: var(--icon-size-md);
     height: var(--icon-size-md);
+    object-fit: contain;
   }
 
   .header-actions__cart-icon {
@@ -231,6 +238,9 @@
     --cart-bubble-top: 4.5px;
     --cart-bubble-right: 2.5px;
 
+    display: flex;
+    align-items: center;
+    justify-content: center;
     position: relative;
   }
 
@@ -247,7 +257,8 @@
     font-weight: var(--font-paragraph--weight);
   }
 
-  .header-actions__cart-icon.header-actions__cart-icon--has-cart svg {
+  .header-actions__cart-icon.header-actions__cart-icon--has-cart svg,
+  .header-actions__cart-icon.header-actions__cart-icon--has-cart img {
     /* Create donut mask where the cart bubble sits */
     mask: radial-gradient(
       calc(var(--cart-bubble-size) + 2px) at calc(100% - var(--cart-bubble-right)) var(--cart-bubble-top),
